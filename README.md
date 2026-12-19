@@ -1,5 +1,21 @@
 What the project is about:
+
 This project implements a conventional bicycle with commercial drive kit, battery pack and smart BMS. 
+
+How the project works:
+The project comprises five main electronics components that interact together to function as required. The major components are: The drive kit, the bicycle, the battery pack, the charger and the smart Battery Management System (BMS).
+The drive kit: Are the electro-mechanical devices. It comprises the geared brushless DC motor, the motor controller and the mounting parts , analog throttle, brake, ignition key and front light.
+The bicycle: This a normal conventional geared bicycle ( bicycle with no gear can also be used) . The chain and the gear are removed and the drive kit is coupled to the bicycle. 
+The battery pack is a 35.2v, 15AH, 11 cells in series (11S),3.2v/ 15AH per cell. 
+The charger: The charger selected is a 42v, 2A DC-DC converter charger that provide regular constant charging of the battery.
+The smart Battery Management System (BMS): The BMS is a Jiabaida, 7-14S, 50A smart BMS configured to work with the 11S required by using the manufacturer wiring specifications ( This specification is included along the references in the project report pdf and can also be downloaded from manufacturer’s website).
+
+The working of the project
+
+The Elecric bicycle 
+When all the components are all connected, the battery pack supply 36v to the motor controller. The DC motor, also a 36v, is connected to the motor controller. The motor controller is provided with an ignition key at the front of the bicycle. Switching ON the ignition key closes all the circuit. Then a twist to the throttle send a speed control signal to the motor controller. The motor controller then provides a controlled speed to the DC motor depending on the level of the twist. The twist action then propel the bicycle forward.
+The battery Management System 
+The JBD BMS is enclosed with the battery pack. It manages cell parameters such as individual cell monitoring, cell passive balancing, state of charge estimation, Safety protection- overvoltage, undervoltage, overcurrent, short circuit and temperature protection. It includes a Bluetooth mobile app user interface to monitor and configure management settings. When a charger is connected, a blinking blue light indicates the BMS is ready for Bluetooth pairing. Then, the BMS charges the battery, the cells and balances the cells automatically and then cut off charging when charge threshold is reached. In order to view the BMS process a phone Bluetooth should be ON and connect to the BMEB Bluetooth name to interact with the BMS. 
 
 How to use:
 1. Check if all connectors plugged
