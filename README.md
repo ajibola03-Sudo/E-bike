@@ -1,5 +1,5 @@
 What the project is about:
-This project implemented a conventional bicycle with commercial drive kit, battery pack and smart BMS. 
+This project implements a conventional bicycle with commercial drive kit, battery pack and smart BMS. 
 
 How to use:
 1. Check if all connectors plugged
