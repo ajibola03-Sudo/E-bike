@@ -27,3 +27,9 @@ How to use:
 7. Adjust the throttle slowly then afterwards as needed.
 8. Apply the brakes- left or right when needed ( This slow down the motor as well as the wheel and the bicycle) as you ride. 
 9. Use the front light if you ride at night by turning on the switch underneath the front light. Resources applicable to this project are provided below.
+
+
+The project of significant significance by solving societal problems and serves as an alternative for urban commuting where students, errand workers, and individuals are the targets users.
+
+1. The societal problems: It is well understood that Internal Combustion Engines( ICE) vehicles of nowadays are not Eco-friendly due to poisonous CO and lead emissions, thus the electric bicycle with no combustion part is an eco-friendly device and it is safer as a micro mobility alternatives when needed.
+2. The target Users: The users of the elecric bicycle enjoy ease of riding rather than pedalin. They can ride where most ICE vehicles can not be used making it a fast and appropriate transportation means in this scenario for students, errand workers and other individuals.
