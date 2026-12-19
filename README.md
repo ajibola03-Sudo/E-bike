@@ -1,6 +1,6 @@
 What the project is about:
 
-This project implements a conventional bicycle with commercial drive kit, battery pack and smart BMS. 
+This project implements an electric bicycle using a conventional bicycle with commercial drive kit, battery pack and smart BMS. 
 
 How the project works:
 The project comprises five main electronics components that interact together to function as required. The major components are: The drive kit, the bicycle, the battery pack, the charger and the smart Battery Management System (BMS).
