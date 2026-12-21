@@ -1,0 +1,20 @@
+00:02 – 00:34 | Title Slide: The societal solutions, significance, and commercialization of the project: the electric bicycle.
+
+00:35 – 01:04 | Slide 1 (E-Bike Conversion Project Pitch): A practical route to cleaner everyday mobility. Electrifying a conventional pedal bicycle using a commercial drive kit, a custom LiFePO4 battery, and smart JBD battery management—a familiar bicycle, upgraded for an electrically assisted journey.
+
+01:05 – 01:35 | Slide 2 (The Societal Need): The problem: short trips are not always easy. Urban congestion, vehicle emissions, and physical effort limit some bicycle journeys, while battery safety concerns and generic conversion batteries lack useful monitoring. This project responds to mobility, energy, and battery-reliability challenges.
+
+01:36 – 02:07 | Slide 3 (The Product): The solution: retrofit, don't replace. We retain a conventional bicycle frame, add a 36-volt, 350-watt geared motor and controller, use an 11-series LiFePO4 battery pack, and monitor and protect the battery with a JBD smart BMS. It is a conversion approach that builds on an existing bicycle.
+
+02:08 – 02:38 | Slide 4 (The Engineering): Designed around battery supervision. Rated at 35.2 volts nominal and 15 amp-hours—or about 528 watt-hours—the system features cell-group voltage, current, and temperature monitoring, passive balancing, configured fault cut-off, and Bluetooth status through the JBD mobile application. Battery management adds visibility and a protective layer.
+
+02:39 – 03:09 | Slide 5 (Build & Integration): A working prototype—not just a concept. The battery pack and smart BMS are assembled, the drive kit is integrated with the bicycle, all electronics are housed in enclosures, and the system wiring and monitoring are fully documented.
+
+03:10 – 03:40 | Slide 6 (Evidence from the Project): What the recorded results show. Around 19 kilometers per hour was reported under road load against a 21.9 kilometers per hour calculated no-load estimate. A cell-voltage spread was recorded at 0.213 volts in one table, and a recorded over-voltage event safely switched the charge path off.
+
+03:41 – 04:11 | Slide 7 (Target Users): Who could use it? Students and campus commuters, workers making short urban journeys, delivery and service riders, and existing bicycle owners seeking electric assistance—focusing initially on people who already own a bicycle and need practical assisted mobility.
+
+04:12 – 04:42 | Slide 8 (A Realistic Market Case): Market feasibility and likely acceptance. The retrofit model reduces the need to buy a complete e-bike, while local assembly and repair support serviceability. Acceptance will depend on total price, range, and battery confidence, so pilot testing and customer feedback are still required.
+
+04:43 – 05:13 | Slide 9 (Commercialisation Roadmap): From prototype to product. Step one: validate with extended road, range, and battery-cycle tests. Step two: refine the enclosure, wiring, charger match, and user interface. Step three: pilot a small fleet with commuters and delivery riders. Step four: launch with local assembly, trained installers, and warranty support. Build evidence, prove repeatability, then scale through service partners.
+	•	05:14 – 05:43 | Slide 10 (The Invitation): A safer, more accessible mobility upgrade. A conventional bicycle becomes electrically assisted, smart battery supervision supports informed operation, and a local retrofit product can be tested and improved. Our next milestone covers pilot users, validated costs, and road data—electrifying the journey while building the evidence for a dependable product.
